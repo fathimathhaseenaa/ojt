@@ -1,0 +1,86 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* height: 100vh; */
+}
+
+.logopage {
+    background-color: #ffffff;
+    width: 350px;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.2);
+    font-size: 16px;
+    text-align: center;
+
+}
+
+.logopage h1 {
+    margin-bottom: 10px;
+}
+
+/* IMAGE */
+.img img {
+    max-width: 70%;
+    height: auto;
+    margin-bottom: 20px;
+}
+
+.input-box {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border-bottom: 2px solid #2160bf;
+    padding: 5px 0;
+    margin-bottom: 20px;
+}
+
+.input-box i {
+    color: #666;
+    font-size: 18px;
+}
+
+/* INPUT FIELD */
+.input-box input {
+    width: 100%0%;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 16px;
+    gap: 20px;
+    line-height: 30px;
+}
+
+
+
+.logopage button {
+    width: 100%;
+    padding: 10px;
+    background-color: rgb(12, 68, 120);
+    border: none;
+    border-radius: 5px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+
+.logopage button:hover {
+    background-color: rgb(21, 105, 97);
+}
+
+/* FOOTER TEXT */
+span {
+    font-size: 14px;
+    
+}
+
+span a {
+    text-decoration: none;
+    color: rgb(12, 68, 120);
+    font-weight: bold;
+}

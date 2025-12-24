@@ -1,0 +1,107 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; /* ensures vertical centering */
+}
+
+.registerpage {
+    background-color: #ffffff;
+    width: 350px;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.2);
+    font-size: 16px;
+    text-align: center;
+    width: 350px;
+    background-color: white;
+}
+
+.registerpage h1 {
+    margin-bottom: 20px;
+}
+
+/* IMAGE */
+.img img {
+    max-width: 60%;
+    height: auto;
+    margin-bottom: 20px;
+}
+
+/* INPUT BOX */
+.input-box {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border-bottom: 2px solid #2160bf;
+    padding: 5px 0;
+    margin-bottom: 20px;
+}
+
+.input-box i {
+    color: #666;
+    font-size: 18px;
+}
+
+/* INPUT FIELD */
+.input-box input {
+    width: 100%; /* fixed */
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 16px;
+    line-height: 20px;
+}
+
+/* Eye toggle icon */
+.input-box .toggle-password {
+    position: absolute;
+    right: 0;
+    cursor: pointer;
+    color: #666;
+}
+
+/* BUTTON */
+.registerpage button {
+    width: 100%;
+    padding: 10px;
+    background-color: rgb(12, 68, 120);
+    border: none;
+    border-radius: 5px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    margin-bottom: 20px;
+    transition: 0.3s;
+}
+
+.registerpage button:hover {
+    background-color: rgb(21, 105, 97);
+}
+
+/* FOOTER TEXT */
+span {
+    font-size: 10px;
+}
+
+span a {
+    text-decoration: none;
+    color: rgb(12, 68, 120);
+    font-weight: bold;
+}
+
+/* Responsive adjustments */
+@media screen and (max-width: 900px) {
+    .registerpage {
+        flex-wrap: wrap;
+        width: 100%;
+        padding: 20px;
+    }
+    .img img {
+        max-width: 10%;
+    }
+}
